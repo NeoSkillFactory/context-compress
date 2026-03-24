@@ -1,0 +1,21 @@
+{
+  "name": "context-compress",
+  "version": "1.0.0",
+  "description": "Compresses and optimizes conversation context to reduce token usage while preserving code, paths, and instructions",
+  "main": "scripts/compress.py",
+  "scripts": {
+    "compress": "python3 scripts/compress.py",
+    "test": "python3 -m pytest scripts/test_compress.py -v"
+  },
+  "keywords": [
+    "context",
+    "compression",
+    "tokens",
+    "optimization",
+    "conversation",
+    "openclaw",
+    "skill"
+  ],
+  "author": "NeoSkillFactory",
+  "license": "MIT"
+}
